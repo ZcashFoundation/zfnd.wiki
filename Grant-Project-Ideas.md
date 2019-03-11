@@ -51,6 +51,7 @@ Core/Security
     - cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275)
     - internal chain fork detector (https://github.com/zcash/zcash/issues/1925)
     - Concept for a distributed monitoring service (https://github.com/paulogr/dstatuspage)
+* Formal verification: identify parts of the Zcash codebase that are security-critical and conducive to formal methods for proving correctness of code. Use start-of-the-art formal verification tools to construct computer-checkable proofs of their correctness, with respect to suitable security specifications. Ideas for such components: the Sapling circuits (or parts thereof), the Bellman cryptographic code (or parts thereof), consensus rules.
 
 Mining
 ----------------
