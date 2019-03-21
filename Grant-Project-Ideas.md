@@ -7,6 +7,7 @@ Other places where such ideas may be collected:
 - [Zcash Foundation issue tracker](https://github.com/ZcashFoundation/zfnd/issues)
 - [Zcash Community Forum](https://forum.zcashcommunity.com/)
 - [Zcash Community Chat](https://chat.zcashcommunity.com/)
+- [Encouraged Community Work from Electric Coin Company](https://github.com/zcash/zcash/projects/27)
 
 Wallets Development
 -----------
