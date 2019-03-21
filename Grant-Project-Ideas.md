@@ -3,9 +3,10 @@ Ideas for Project Grants
 This page is for listing and discussing ideas for projects that could be supported by [ZF Grants](https://grants.zfnd.org/). Everyone is welcome to add new ideas, or to use these ideas in their own projects and grant proposals.
 
 Other places where such ideas may be collected:
-- the [Zcash issue tracker](https://github.com/zcash/zcash/issues) and the [Zcash Foundation issue tracker](https://github.com/ZcashFoundation/ZcashFoundation/issues)
-- the [Zcash forum](https://forum.zcashcommunity.com/)
-- the [Zcash Community Chat](https://chat.zcashcommunity.com/)
+- [Zcash project issue tracker](https://github.com/zcash/zcash/issues)
+- [Zcash Foundation issue tracker](https://github.com/ZcashFoundation/zfnd/issues)
+- [Zcash Community Forum](https://forum.zcashcommunity.com/)
+- [Zcash Community Chat](https://chat.zcashcommunity.com/)
 
 Wallets Development
 -----------
