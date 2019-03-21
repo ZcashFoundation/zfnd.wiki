@@ -78,9 +78,8 @@ Ongoing services
 Examples of online service types that already exist, and can be supported by the Zcash Foundation:
 
 - Xyzcash runs several Tor hidden services that offer connectivity to the hidden service community. So far these are supported by community donations (not including the Foundation). https://forum.zcashcommunity.com/t/zcash-on-tor-a-community-funded-proposal/14651
-- MineZcash operates the community rocket chat chat.zcashcommunity.com
+- MineZcash operates the community chat, chat.zcashcommunity.com, and the forum, forum.zcashcommunity.com, on behalf of the Zcash Foundation
 - @radix42 operates the blockchain explorer at https://insight.mercerweiss.com
-- The Zcash Company operates forum.z.cash
 - Proving key distribution: mirrors are needed (@radix42 runs one), as well improved reliability and speed of downloading proving keys (https://github.com/zcash/zcash/issues/1296)
 
 Education and outreach
